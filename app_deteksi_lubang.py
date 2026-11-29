@@ -19,9 +19,9 @@ if not os.path.exists(MODEL_PATH):
 model = YOLO(MODEL_PATH) if os.path.exists(MODEL_PATH) else None
 
 
-# ==========================================
+# ==============================================
 # 2. FUNGSI ANALISIS PCD KONVENSIONAL (OPENCV)
-# ==========================================
+# ==============================================
 def analisis_keparahan_pcd(crop_img, total_frame_area):
     if crop_img.size == 0:
         return 0, 0.0, "Tidak Valid", (255, 255, 255), None
